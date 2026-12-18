@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barretotour Viagens — Sua próxima viagem começa aqui</title>
+  <meta name="description" content="Barretotour Viagens: peça sua cotação de passagens e pacotes e receba atendimento direto pelo WhatsApp.">
+  <meta name="theme-color" content="#0a3d91">
+  <link rel="icon" type="image/jpeg" href="images/barretotour-logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="topo">
+  <div class="container nav-inner">
+    <a class="logo" href="#inicio" aria-label="Barretotour Viagens">
+      <img src="images/barretotour-logo.jpg" alt="Barretotour Viagens">
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#historia">Nossa história</a>
+      <a href="#cotacao">Cotação</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a class="btn btn-orange btn-sm" href="#cotacao">Pedir cotação</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Barretotour Viagens</p>
+        <h1>Sua próxima viagem <span>começa aqui.</span></h1>
+        <p class="lead">Passagens, pacotes e roteiros sob medida. Conte para onde quer ir e nossa equipe responde direto no seu WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn btn-orange" href="#cotacao">Quero uma cotação</a>
+          <a class="btn btn-ghost" id="igHero" href="#" target="_blank" rel="noopener">Siga no Instagram</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Destinos incríveis">
+        <div class="hero-main-photo"></div>
+        <div class="hero-mini-photo"></div>
+        <div class="hero-badge"><strong>Do sonho</strong><span>à viagem realizada</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINOS -->
+  <section class="destinations" aria-labelledby="destinos-title">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">Escolha sua próxima experiência</p>
+          <h2 id="destinos-title">Destinos para todos os momentos</h2>
+        </div>
+        <a class="text-link" href="#cotacao">Criar meu roteiro <span>→</span></a>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card destination-card-tall">
+          <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=900&q=85" alt="Rio de Janeiro" loading="lazy">
+          <div class="destination-info"><span>Brasil</span><h3>Praias & natureza</h3></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85" alt="Paris" loading="lazy">
+          <div class="destination-info"><span>França</span><h3>Romance em Paris</h3></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=85" alt="Santorini" loading="lazy">
+          <div class="destination-info"><span>Grécia</span><h3>Ilhas inesquecíveis</h3></div>
+        </article>
+        <article class="destination-card destination-card-wide">
+          <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=85" alt="Roma" loading="lazy">
+          <div class="destination-info"><span>Itália</span><h3>História viva</h3></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTÓRIA -->
+  <section class="section" id="historia">
+    <div class="container about">
+      <div>
+        <p class="eyebrow dark">Nossa história</p>
+        <h2>Viajar bem é cuidar de cada detalhe</h2>
+        <!-- ✏️ EDITE ESTE TEXTO com a história real da Barretotour -->
+        <p>A Barretotour nasceu da vontade de aproximar as pessoas dos lugares que elas sonham conhecer. Começamos atendendo amigos e familiares e, de indicação em indicação, fomos crescendo com um jeito próprio de trabalhar: conversa de verdade, atenção aos detalhes e preço justo.</p>
+        <p>Hoje ajudamos clientes a viajar pelo Brasil e pelo mundo, do fim de semana na praia à viagem internacional. Cada cotação é feita por pessoas, sem robôs, e acompanhada do começo ao fim, da escolha do destino até a volta para casa.</p>
+      </div>
+      <ul class="values">
+        <li><span class="ico">💬</span><div><strong>Atendimento humano</strong><br>Falamos com você pelo WhatsApp, no seu ritmo.</div></li>
+        <li><span class="ico">🧭</span><div><strong>Roteiros sob medida</strong><br>Cada viagem é montada do seu jeito.</div></li>
+        <li><span class="ico">🤝</span><div><strong>Confiança</strong><br>Transparência do orçamento à volta para casa.</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- COTAÇÃO -->
+  <section class="quote" id="cotacao">
+    <div class="quote-bg" id="bgA"></div>
+    <div class="quote-bg" id="bgB"></div>
+    <div class="quote-overlay"></div>
+    <div class="container quote-inner">
+      <div class="quote-intro">
+        <p class="eyebrow">Cotação rápida</p>
+        <h2>Para onde vamos?</h2>
+        <p>Escolha o destino e a foto do lugar aparece ao fundo. Ao enviar, abrimos o WhatsApp da Barretotour com tudo preenchido.</p>
+        <div class="place-tag" id="placeTag" hidden>📍 <span id="placeName"></span></div>
+      </div>
+
+      <form class="card" id="quoteForm" novalidate autocomplete="on">
+        <input type="text" name="site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <fieldset>
+          <legend>Seus dados</legend>
+          <div class="grid2">
+            <label>Nome completo
+              <input type="text" name="nome" id="nome" required maxlength="80" autocomplete="name" placeholder="Seu nome">
+            </label>
+            <label>WhatsApp
+              <input type="tel" name="whatsapp" id="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="(81) 99999-9999">
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>✈️ Ida</legend>
+          <div class="grid2">
+            <label>Saindo de
+              <input type="text" name="origem" id="origem" required maxlength="80" placeholder="Ex.: Recife - PE">
+            </label>
+            <label>Data da ida
+              <input type="date" name="dataIda" id="dataIda" required>
+            </label>
+          </div>
+
+          <div id="destSelects" class="grid3">
+            <label>País
+              <select id="selPais" required></select>
+            </label>
+            <label>Estado / região
+              <select id="selEstado" required disabled></select>
+            </label>
+            <label>Cidade
+              <select id="selCidade" required disabled></select>
+            </label>
+          </div>
+
+          <div id="destManual" class="grid3" hidden>
+            <label>País <input type="text" id="manPais" maxlength="80" placeholder="Ex.: Canadá"></label>
+            <label>Estado / região <input type="text" id="manEstado" maxlength="80" placeholder="Ex.: Quebec"></label>
+            <label>Cidade <input type="text" id="manCidade" maxlength="80" placeholder="Ex.: Montreal"></label>
+          </div>
+          <button type="button" class="link" id="toggleManual">Não achou? Digitar outro destino</button>
+        </fieldset>
+
+        <fieldset>
+          <legend>🔙 Volta</legend>
+          <label class="check"><input type="checkbox" id="somenteIda"> Apenas ida (sem volta)</label>
+          <div class="grid2" id="voltaFields">
+            <label>Voltando para
+              <input type="text" name="destinoVolta" id="destinoVolta" maxlength="80" placeholder="Em branco = mesma cidade de saída">
+            </label>
+            <label>Data da volta
+              <input type="date" name="dataVolta" id="dataVolta">
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="grid2">
+          <label>Passageiros
+            <input type="number" id="passageiros" min="1" max="50" value="1">
+          </label>
+          <label>Observações <span class="opt">(opcional)</span>
+            <input type="text" id="observacoes" maxlength="500" placeholder="Crianças, bagagem, hotel…">
+          </label>
+        </div>
+
+        <p class="form-msg" id="quoteMsg" role="status" aria-live="polite"></p>
+        <button class="btn btn-orange btn-block" type="submit" id="quoteBtn">Enviar cotação pelo WhatsApp</button>
+        <p class="fine">Ao enviar, guardamos sua solicitação para a equipe da Barretotour entrar em contato.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section alt" id="depoimentos">
+    <div class="container">
+      <p class="eyebrow dark center">Quem viajou com a gente</p>
+      <h2 class="center">Clientes e feedbacks</h2>
+      <div class="testimonials" id="testimonials">
+        <p class="empty" id="emptyTestimonials">Ainda não há depoimentos publicados. Seja o primeiro a compartilhar sua viagem!</p>
+      </div>
+
+      <form class="card feedback" id="fbForm" novalidate>
+        <h3>Compartilhe sua experiência</h3>
+        <input type="text" name="site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="grid2">
+          <label>Seu nome <input type="text" id="fbNome" required maxlength="60"></label>
+          <label>Destino da viagem <span class="opt">(opcional)</span> <input type="text" id="fbDestino" maxlength="80" placeholder="Ex.: Porto de Galinhas"></label>
+        </div>
+        <div class="stars-row">
+          <span>Sua nota</span>
+          <div class="stars" role="radiogroup" aria-label="Nota de 1 a 5">
+            <input type="radio" name="nota" id="s5" value="5" checked><label for="s5" title="5">★</label>
+            <input type="radio" name="nota" id="s4" value="4"><label for="s4" title="4">★</label>
+            <input type="radio" name="nota" id="s3" value="3"><label for="s3" title="3">★</label>
+            <input type="radio" name="nota" id="s2" value="2"><label for="s2" title="2">★</label>
+            <input type="radio" name="nota" id="s1" value="1"><label for="s1" title="1">★</label>
+          </div>
+        </div>
+        <label>Mensagem <textarea id="fbTexto" required rows="4" maxlength="600" placeholder="Conte como foi a sua viagem…"></textarea></label>
+        <label>Foto da viagem <span class="opt">(opcional)</span> <input type="file" id="fbFoto" accept="image/jpeg,image/png,image/webp"></label>
+        <p class="form-msg" id="fbMsg" role="status" aria-live="polite"></p>
+        <button class="btn btn-blue" type="submit" id="fbBtn">Enviar depoimento</button>
+        <p class="fine">Os depoimentos são publicados após aprovação da equipe.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container foot-inner">
+    <div>
+      <div class="logo light"><img src="images/barretotour-logo.jpg" alt="Barretotour Viagens"></div>
+      <p>Viagens com atendimento de gente de verdade.</p>
+    </div>
+    <div class="foot-links">
+      <a id="igFoot" href="#" target="_blank" rel="noopener">Instagram @barretotourviagens</a>
+      <a id="waFoot" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a href="admin.html">Área da equipe</a>
+    </div>
+  </div>
+  <p class="copy">© <span id="ano"></span> Barretotour Viagens. Todos os direitos reservados.</p>
+</footer>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬</a>
+
+<script src="js/config.js"></script>
+<script src="js/destinos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

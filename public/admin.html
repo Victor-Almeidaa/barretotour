@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Painel — Barretotour</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin">
+
+<section id="loginView" class="login">
+  <form class="card" id="loginForm">
+    <div class="logo dark"><span>Barreto<b>tour</b></span></div>
+    <h1>Painel da equipe</h1>
+    <label>Senha de acesso
+      <input type="password" id="senha" required autocomplete="current-password" autofocus>
+    </label>
+    <p class="form-msg" id="loginMsg" role="alert"></p>
+    <button class="btn btn-orange btn-block" type="submit">Entrar</button>
+    <p class="fine"><a href="index.html">← Voltar ao site</a></p>
+  </form>
+</section>
+
+<section id="appView" hidden>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo"><span>Barreto<b>tour</b></span> <small class="badge">Painel</small></div>
+      <div class="nav-right">
+        <a href="index.html" class="nav-link">Ver site</a>
+        <button class="btn btn-orange btn-sm" id="logoutBtn">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container panel">
+    <div class="stats" id="stats"></div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="cot" role="tab">Cotações</button>
+      <button class="tab" data-tab="dep" role="tab">Depoimentos <span class="pill" id="pendCount" hidden></span></button>
+    </div>
+
+    <div id="tabCot">
+      <div class="toolbar">
+        <input type="search" id="busca" placeholder="Buscar por nome, WhatsApp ou destino…">
+        <select id="filtroStatus">
+          <option value="">Todos os status</option>
+          <option>Novo</option><option>Em contato</option><option>Fechado</option><option>Cancelado</option>
+        </select>
+        <button class="btn btn-blue btn-sm" id="csvBtn">Exportar CSV</button>
+        <button class="btn btn-sm btn-light" id="reloadBtn">Atualizar</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Recebida</th><th>Cliente</th><th>Ida</th><th>Volta</th><th>Pax</th><th>Status</th><th></th></tr></thead>
+          <tbody id="cotBody"></tbody>
+        </table>
+      </div>
+      <p class="empty" id="cotEmpty" hidden>Nenhuma cotação encontrada.</p>
+    </div>
+
+    <div id="tabDep" hidden>
+      <div id="depList" class="dep-list"></div>
+      <p class="empty" id="depEmpty" hidden>Nenhum depoimento recebido ainda.</p>
+    </div>
+  </main>
+</section>
+
+<script src="js/config.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

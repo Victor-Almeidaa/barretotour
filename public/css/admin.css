@@ -1,0 +1,41 @@
+body.admin{background:var(--bg);min-height:100vh}
+.login{min-height:100vh;display:grid;place-items:center;padding:1rem;background:linear-gradient(135deg,var(--blue-dark),var(--blue))}
+.login .card{width:min(380px,100%)}
+.login h1{font-size:1.4rem;color:var(--blue);margin:.6rem 0 1rem}
+.logo.dark{color:var(--blue)}
+.badge{background:var(--orange);color:#fff;border-radius:6px;padding:.1rem .5rem;font-size:.7rem;font-weight:700;letter-spacing:0;vertical-align:middle}
+.nav-right{display:flex;align-items:center;gap:1rem}.nav-link{color:#fff;text-decoration:none;font-weight:600}
+.panel{padding:1.6rem 0 3rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-bottom:1.4rem}
+.stat{background:#fff;border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:0 2px 8px rgba(10,61,145,.08);border-top:4px solid var(--blue)}
+.stat.o{border-top-color:var(--orange)}
+.stat b{display:block;font-size:1.9rem;color:var(--blue)}.stat span{color:var(--muted);font-size:.85rem}
+.tabs{display:flex;gap:.4rem;border-bottom:2px solid var(--line);margin-bottom:1rem}
+.tab{background:none;border:0;padding:.7rem 1.2rem;font:inherit;font-weight:700;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
+.tab.active{color:var(--blue);border-bottom-color:var(--orange)}
+.pill{background:var(--orange);color:#fff;border-radius:999px;padding:0 .5rem;font-size:.75rem}
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.toolbar input,.toolbar select{margin:0;width:auto;flex:1 1 200px}
+.toolbar select{flex:0 1 180px}
+.btn-light{background:#fff;border:1.5px solid var(--line);color:var(--blue)}
+.table-wrap{overflow-x:auto;background:#fff;border-radius:var(--radius);box-shadow:0 2px 8px rgba(10,61,145,.08)}
+table{width:100%;border-collapse:collapse;min-width:860px}
+th,td{padding:.8rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:.92rem}
+th{background:var(--blue);color:#fff;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td small{display:block;color:var(--muted)}
+td a{color:var(--blue);font-weight:600}
+td select{margin:0;padding:.4rem .5rem;width:auto}
+.st-Novo{border-color:var(--orange)!important;background:#fff4e8!important}
+.st-Fechado{border-color:#1a7f37!important;background:#e9f8ee!important}
+.st-Cancelado{border-color:#999!important;background:#eee!important}
+.row-actions{display:flex;gap:.4rem;flex-wrap:wrap}
+.mini{border:0;border-radius:8px;padding:.4rem .7rem;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.mini.wa{background:#25d366;color:#fff}.mini.del{background:#fde7e5;color:#b3261e}
+.mini.ok{background:var(--blue);color:#fff}.mini.hide{background:#eee;color:#444}
+.dep-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.dep{background:#fff;border-radius:var(--radius);box-shadow:0 2px 8px rgba(10,61,145,.08);overflow:hidden}
+.dep img{width:100%;height:170px;object-fit:cover}
+.dep .tbody p{margin:.4rem 0 .8rem}
+.tag{font-size:.75rem;font-weight:700;border-radius:6px;padding:.1rem .5rem}
+.tag.pend{background:#fff4e8;color:var(--orange-dark)}.tag.pub{background:#e9f8ee;color:#1a7f37}
